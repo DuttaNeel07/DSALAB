@@ -1,0 +1,10 @@
+1stack.c
+2infix.c
+3postfix.c
+4queue.c
+5cqueue.c
+6sll.c
+7lqueue.c
+8dll.c
+9tree.c
+10bst.c
